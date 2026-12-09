@@ -1,20 +1,20 @@
 {
-  "name": "lhafile",
-  "package": "lhafile",
-  "version": "1.0.0",
-  "title": "مكتبة lhafile — مكتبة lhafile للغة APL للغة APL",
-  "description": "مكتبة lhafile للغة APL. كلمات عربية للغة APL تلف حزمة lhafile.",
-  "entry": "lhafile_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "lhafile"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "lhafile"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-lhafile"
+ "name": "lhafile",
+ "package": "lhafile",
+ "version": "1.0.0",
+ "title": "مكتبة lhafile للغة APL",
+ "description": "مكتبة lhafile للغة APL. كلمات عربية للغة APL تلف حزمة lhafile.",
+ "entry": "lhafile_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "lhafile"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "lhafile"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-lhafile"
 }
