@@ -3,7 +3,7 @@
  "package": "lhafile",
  "version": "1.0.0",
  "title": "مكتبة lhafile للغة APL",
- "description": "مكتبة lhafile للغة APL. كلمات عربية للغة APL تلف حزمة lhafile.",
+ "description": "قراءة أرشيفات LHA بأسماء عربية: معلومات الأرشيف وحمايته.",
  "entry": "lhafile_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
